@@ -133,7 +133,7 @@ sequenceDiagram
     loop 5 rounds (Round 1 discarded as BT warmup)
         C->>H: CAL_REQ
         H->>C: CHIRP_GO (incl. exact hostQueuedMs)
-        Note over H,C: Both emit 30 ms chirp (1.2–4.2 kHz); Client records both
+        Note over H,C: Both emit 30 ms chirp (1.2-4.2 kHz), Client records both
         H->>C: CAL_DONE
     end
     C->>H: CALIBRATION_REPORT (signedDelayMs)
